@@ -1,38 +1,25 @@
-Scrum na Intel: Uma Transformação Ágil em Ambiente Corporativo
-Resumo
-Este artigo apresenta uma análise crítica da adoção do Scrum pela Intel, destacando os desafios enfrentados, as adaptações realizadas e os resultados obtidos. A experiência mostra como metodologias ágeis podem ser eficazes mesmo em ambientes técnicos e corporativos complexos.
+Como a Intel Usou o Scrum para Melhorar Seus Projetos
 
-1. Introdução
-A Intel, tradicionalmente orientada ao modelo waterfall, iniciou uma experiência com Scrum em sua equipe de engenharia de desenvolvimento de produtos (PDE). O objetivo era testar o framework ágil em sua forma original por três meses antes de realizar adaptações.
+A Intel, uma das maiores empresas de tecnologia do mundo, enfrentava dificuldades para entregar seus projetos de forma rápida e eficiente. Para resolver isso, decidiu testar uma nova forma de trabalhar chamada Scrum, que é uma metodologia ágil usada para organizar equipes e melhorar a entrega de resultados.
 
-2. Desafios e Estratégias
-A empresa enfrentou obstáculos como:
+O que é Scrum?
+Scrum é uma maneira de organizar o trabalho em equipe com ciclos curtos (chamados de “sprints”), reuniões rápidas e foco em entregar partes do projeto aos poucos, sempre com espaço para ajustes e melhorias.
+O que a Intel fez?
+A empresa aplicou o Scrum por três meses, seguindo todas as regras do método. Mesmo com muitos desafios — como equipes espalhadas em diferentes lugares e uma cultura antiga de trabalho — a Intel conseguiu adaptar o Scrum à sua realidade.
 
-Linguagens proprietárias
-Falta de frameworks de testes
-Equipes distribuídas
+Quais foram os resultados?
+Os projetos ficaram 66% mais rápidos.
+As equipes ficaram mais motivadas.
+A comunicação e a transparência melhoraram.
+A empresa passou a entregar mais valor com menos esforço.
 
-A estratégia de aplicar o Scrum “by the book” permitiu uma avaliação honesta da metodologia.
-
-3. Adaptações e Cultura
-Para escalar o Scrum, a Intel criou estruturas como Business Owners (BOs) e Process Action Teams (PATs). A criação de uma wiki interna e a liberdade concedida às equipes após o período inicial reforçaram a cultura de aprendizado e adaptação.
-
-4. Resultados
-A adoção do Scrum gerou:
-
-Redução de 66% no ciclo de desenvolvimento
-Melhoria na entrega e na moral das equipes
-Maior transparência organizacional
+O que podemos aprender com isso?
+Mesmo empresas grandes e tradicionais podem se beneficiar de métodos ágeis como o Scrum. O segredo está em:
+  - Testar antes de adaptar.
+  - Dar autonomia às equipes.
+  - Aprender com os erros.
+  - Focar em resultados reais.
 
 
-5. Reflexões
-Pontos fortes: definição clara de “Pronto”, sprints curtos, métricas visuais.
-Pontos de atenção: micromanagement por POs, backlogs inflados, dificuldades com estimativas.
-Recomendações: investir em capacitação, promover feedback contínuo e reforçar o papel do PO como facilitador.
-
-6. Conclusão
-O case da Intel comprova que o Scrum pode ser eficaz em ambientes complexos, desde que haja comprometimento, adaptação consciente e foco em resultados reais.
-
-
-Referência
+Referência:
 JAMES, Michael. Agile Project Development at Intel: A Scrum Odyssey. Disponível em: http://www.michaeljames.org/Intel-case-study.pdf
